@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用认知提升"
+  short_description: "用结构化流程分析复杂问题、评估证据、形成判断并复盘更新。"
+  default_prompt: "请用通用认知提升方法，帮我分析这个问题。"
